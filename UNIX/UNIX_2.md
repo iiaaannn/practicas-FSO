@@ -1,3 +1,19 @@
+- [Comandos de UNIX ||](#comandos-de-unix-)
+  - [Entrada/Salida en la ejecución de comandos](#entradasalida-en-la-ejecución-de-comandos)
+    - [Entrada de un comando](#entrada-de-un-comando)
+    - [Entrada estándar](#entrada-estándar)
+    - [Salida de un comando](#salida-de-un-comando)
+    - [Salida estándar](#salida-estándar)
+    - [Salida de errores de un comando](#salida-de-errores-de-un-comando)
+    - [Salida de errores estándar](#salida-de-errores-estándar)
+  - [Comandos avanzados](#comandos-avanzados)
+  - [Redirecciones](#redirecciones)
+    - [Redirecciones de entrada](#redirecciones-de-entrada)
+    - [Redirecciones de salida](#redirecciones-de-salida)
+    - [Redirección de salida de errores](#redirección-de-salida-de-errores)
+  - [Tuberías](#tuberías)
+
+
 # Comandos de UNIX ||
 
 ## Entrada/Salida en la ejecución de comandos
